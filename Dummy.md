@@ -1,2 +1,0 @@
-- [ ] is this a checklist?
-- [ ] [App.js](./App.js)
